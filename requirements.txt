@@ -1,4 +1,4 @@
-mne==1.8.0
+mne==1.13.2
 numpy==1.26.4
 psychopy==2024.2.4
 pyOpenBCI==0.13
